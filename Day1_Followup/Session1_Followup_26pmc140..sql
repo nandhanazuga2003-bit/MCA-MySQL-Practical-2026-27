@@ -5,7 +5,7 @@ SELECT * FROM department;
 INSERT INTO department (department_name, building)
 VALUES
 ('Science', 'Block C'),
-('Arts', 'Block D');
+('Arts', 'Block D'); 
 SELECT * FROM department;
 INSERT INTO student
 (student_name, email, age, admission_date, department_id)
@@ -102,3 +102,4 @@ SELECT
 FROM student
 INNER JOIN department
 ON student.department_id = department.department_id;
+
