@@ -1,35 +1,54 @@
 
-# MCA MySQL Practical Repository
+# CityCare Hospital – Database Design and Implementation
 
-## Student Information
+## 1. Project Title
+**Database Design for CityCare Hospital**
 
-- Name: Nandhana Pradeep
-- Register Number: 26PMC140
-- Programme: MCA
-- Academic Year: 2026-2027
+## 2. Description
+CityCare Hospital is a medium-sized private hospital that requires a database management system to maintain its hospital records. This project focuses on designing and implementing a relational database using MySQL to manage departments, doctors, patients, and appointments.
 
-## Objective
+The database helps organize hospital information, reduce record-keeping problems, and manage appointment details efficiently.
 
-This repository documents my daily learning and practical exercises in MySQL.
+## 3. Technologies Used
+- Database: MySQL
+- Tool: MySQL Workbench
+- Language: SQL
 
-## Topics Covered
+## 4. Database Name
+`citycare_db`
 
-| Session | Topic | Status |
-|---------|-------|--------|
-| Day 01 | MySQL Basics and Constraints | Completed |
-| Day 02 | DML Commands | Pending |
-| Day 03 | SELECT Queries | Pending |
-| Day 04 | SQL Operators | Pending |
-| Day 05 | Aggregate Functions | Pending |
+## 5. Tables Created
 
-## Learning Evidence
+The database consists of four main tables:
 
-All practical exercises are maintained as SQL files with descriptions and comments.
+1. **Department:** Stores department ID, department name, and floor number.
+2. **Doctor:** Stores doctor ID, registration number, doctor name, specialization, email, and department ID.
+3. **Patient:** Stores patient ID, patient name, date of birth, phone number, and blood group.
+4. **Appointment:** Stores appointment ID, appointment date, appointment time, doctor ID, patient ID, and appointment status.
 
-The Git commit history provides evidence of my continuous learning and progress.
+## 6. Constraints Used
+- **PRIMARY KEY:** Uniquely identifies each record.
+- **AUTO_INCREMENT:** Automatically generates ID values.
+- **NOT NULL:** Prevents mandatory fields from being empty.
+- **UNIQUE:** Prevents duplicate department names, registration numbers, emails, and phone numbers.
+- **FOREIGN KEY:** Establishes relationships between tables.
+- **CHECK:** Restricts blood groups and appointment statuses to allowed values.
+- **DEFAULT:** Sets the appointment status to 'Scheduled' automatically.
 
-     
+## 7. Implementation Steps
+1. Created the database named `citycare_db`.
+2. Identified the four main entities and designed the tables.
+3. Created all four tables using CREATE TABLE statements.
+4. Verified the database structure using SHOW TABLES and DESCRIBE commands.
+5. Inserted sample records into all four tables.
+6. Tested foreign key, CHECK, UNIQUE, and NOT NULL constraints.
 
-git status
-git add .
-git commit -m ""
+## 8. Testing
+The following constraint tests were performed:
+
+- Foreign Key: Tried inserting a doctor with a non-existing department ID.
+- CHECK: Tried inserting a patient with an invalid blood group (C+).
+- UNIQUE: Tried inserting two patients with the same phone number.
+- NOT NULL: Tried inserting a doctor without providing a name.
+
+The expected errors were observed during constraint testing.
