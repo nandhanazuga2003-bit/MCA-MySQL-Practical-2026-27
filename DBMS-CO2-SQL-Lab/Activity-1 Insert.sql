@@ -166,5 +166,3 @@ SELECT Status FROM Registrations;
 
 
 
-
-888888888888
